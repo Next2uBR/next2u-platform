@@ -98,7 +98,7 @@ export default function Home() {
   return (
     <main style={styles.page}>
       <nav style={styles.nav}>
-        <div style={styles.logo}>NEXT2U<span style={{ color: "#42cfff" }}>.</span></div>
+        <div style={styles.logo}>NEXT2U_ia<span style={{ color: "#42cfff" }}>.</span></div>
         <div style={styles.links}>
           <a href="#inicio" style={{ color: "#ffffff", textDecoration: "none" }}>Início</a>
           <a href="#nexus" style={{ color: "#ffffff", textDecoration: "none" }}>NEXUS</a>
@@ -155,7 +155,7 @@ export default function Home() {
       </section>
 
       <section id="sobre" style={{ ...styles.section, textAlign: "center" }}>
-        <div style={styles.tag}>NEXT2U</div>
+        <div style={styles.tag}>NEXT2U_ia</div>
         <h2 style={{ fontSize: "32px", marginTop: "16px" }}>
           Tecnologia para ampliar possibilidades.
         </h2>
