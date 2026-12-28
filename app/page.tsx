@@ -172,7 +172,7 @@ export default function Home() {
         color: "#8195ad",
         fontSize: "13px"
       }}>
-        © {new Date().getFullYear()} NEXT2U. Todos os direitos reservados.
+        © {new Date().getFullYear()} NEXT2U_ia. Todos os direitos reservados.
       </footer>
     </main>
   );
