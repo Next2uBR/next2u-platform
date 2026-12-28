@@ -1,65 +1,181 @@
-import Image from "next/image";
+const styles = {
+  page: {
+    minHeight: "100vh",
+    background: "#07111f",
+    color: "#f4f8ff",
+    fontFamily: "Arial, sans-serif",
+  },
+  nav: {
+    maxWidth: "1120px",
+    margin: "auto",
+    padding: "28px 24px",
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    flexWrap: "wrap" as const,
+    gap: "18px",
+  },
+  logo: {
+    fontSize: "25px",
+    fontWeight: 800,
+    letterSpacing: "2px",
+    color: "#ffffff",
+  },
+  links: {
+    display: "flex",
+    gap: "24px",
+    flexWrap: "wrap" as const,
+    fontSize: "14px",
+  },
+  hero: {
+    maxWidth: "1120px",
+    margin: "auto",
+    padding: "105px 24px 90px",
+    textAlign: "center" as const,
+  },
+  tag: {
+    color: "#42d9ff",
+    letterSpacing: "3px",
+    fontSize: "12px",
+    fontWeight: 700,
+  },
+  heading: {
+    fontSize: "clamp(42px, 7vw, 76px)",
+    lineHeight: 1.08,
+    margin: "25px 0",
+    fontWeight: 800,
+  },
+  highlight: {
+    color: "#42cfff",
+  },
+  description: {
+    maxWidth: "700px",
+    margin: "auto",
+    color: "#aabbd0",
+    fontSize: "18px",
+    lineHeight: 1.8,
+  },
+  button: {
+    display: "inline-block",
+    marginTop: "35px",
+    padding: "16px 30px",
+    borderRadius: "8px",
+    background: "#168bd4",
+    color: "#ffffff",
+    textDecoration: "none",
+    fontWeight: 700,
+  },
+  section: {
+    maxWidth: "1120px",
+    margin: "auto",
+    padding: "45px 24px 100px",
+  },
+  cards: {
+    display: "grid",
+    gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))",
+    gap: "22px",
+    marginTop: "35px",
+  },
+  card: {
+    padding: "30px",
+    border: "1px solid #20364d",
+    borderRadius: "14px",
+    background: "#0c1b2d",
+  },
+  cardTitle: {
+    color: "#42cfff",
+    fontSize: "23px",
+    marginBottom: "12px",
+  },
+  cardText: {
+    color: "#aabbd0",
+    lineHeight: 1.7,
+    fontSize: "15px",
+  },
+};
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main style={styles.page}>
+      <nav style={styles.nav}>
+        <div style={styles.logo}>NEXT2U<span style={{ color: "#42cfff" }}>.</span></div>
+        <div style={styles.links}>
+          <a href="#inicio" style={{ color: "#ffffff", textDecoration: "none" }}>Início</a>
+          <a href="#nexus" style={{ color: "#ffffff", textDecoration: "none" }}>NEXUS</a>
+          <a href="#atlas" style={{ color: "#ffffff", textDecoration: "none" }}>ATLAS</a>
+          <a href="#sobre" style={{ color: "#ffffff", textDecoration: "none" }}>Sobre</a>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </nav>
+
+      <section id="inicio" style={styles.hero}>
+        <div style={styles.tag}>INTELIGÊNCIA ARTIFICIAL • AUTOMAÇÃO • INOVAÇÃO</div>
+        <h1 style={styles.heading}>
+          O futuro da inteligência começa <span style={styles.highlight}>aqui.</span>
+        </h1>
+        <p style={styles.description}>
+          Conectamos inteligência artificial, agentes especializados e
+          automação para transformar ideias em soluções, projetos e resultados.
+        </p>
+        <a href="#nexus" style={styles.button}>Conheça nossa plataforma</a>
+      </section>
+
+      <section id="nexus" style={styles.section}>
+        <div style={styles.tag}>NOSSA TECNOLOGIA</div>
+        <h2 style={{ fontSize: "36px", marginTop: "14px" }}>
+          Inteligência trabalhando em conjunto.
+        </h2>
+
+        <div style={styles.cards}>
+          <article style={styles.card}>
+            <h3 style={styles.cardTitle}>NEXUS</h3>
+            <p style={styles.cardText}>
+              Uma plataforma multiagente que conecta diferentes inteligências
+              artificiais para analisar desafios, executar tarefas e desenvolver
+              soluções integradas.
+            </p>
+          </article>
+
+          <article id="atlas" style={styles.card}>
+            <h3 style={styles.cardTitle}>ATLAS</h3>
+            <p style={styles.cardText}>
+              O agente central de coordenação do ecossistema. Sua proposta é
+              organizar tarefas, selecionar agentes especializados e consolidar
+              resultados.
+            </p>
+          </article>
+
+          <article style={styles.card}>
+            <h3 style={styles.cardTitle}>ECOSSISTEMA</h3>
+            <p style={styles.cardText}>
+              Um ambiente preparado para conectar agentes, ferramentas,
+              automações e projetos em uma arquitetura expansível.
+            </p>
+          </article>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section id="sobre" style={{ ...styles.section, textAlign: "center" }}>
+        <div style={styles.tag}>NEXT2U</div>
+        <h2 style={{ fontSize: "32px", marginTop: "16px" }}>
+          Tecnologia para ampliar possibilidades.
+        </h2>
+        <p style={{ ...styles.description, fontSize: "16px" }}>
+          Estamos construindo uma nova forma de trabalhar com inteligência
+          artificial: conectada, colaborativa e orientada a resultados.
+        </p>
+      </section>
+
+      <footer style={{
+        borderTop: "1px solid #20364d",
+        padding: "28px 24px",
+        textAlign: "center",
+        color: "#8195ad",
+        fontSize: "13px"
+      }}>
+        © {new Date().getFullYear()} NEXT2U. Todos os direitos reservados.
+      </footer>
+    </main>
+  );
+}
   );
 }
